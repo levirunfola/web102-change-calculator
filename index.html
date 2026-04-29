@@ -4,11 +4,36 @@
   <head>
     <meta charset="utf-8">
     <title>Change Calculator</title>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <!-- Write your markup here -->
-
-    <!-- Don't forget to add your <script> tag here -->
-
+    <div id="heading">
+     <h1 id="title">Change Calculator</h1>
+    <h2 id="sub-header">Input information to get Change</h2>
+    </div>
+    <div id="content">
+    <input id="amount-due" placeholder="Input amount due"></input>
+    <input id="amount-received" placeholder="Input amount received"></input>
+    <button id="calculate-change">Calculate</button>
+    <h2 id="invalid"></h2>
+    </div>
+    <div id="return">
+          <h2 id="dollar">Dollars
+            <p id="dollars-output">0</p>
+          </h2>
+          <h2 id="quarter">Quarters
+         <p id="quarters-output">0</p>
+         </h2>
+         <h2 id="dime">Dimes
+         <p id="dimes-output">0</p>
+         </h2>
+         <h2 id="nickel">Nickels
+         <p id="nickels-output">0</p>
+         </h2>
+         <h2 id="penny">Pennies
+         <p id="pennies-output">0</p>
+         </h2>
+    </div>
+   <script src="main.js"></script>
   </body>
 </html>
