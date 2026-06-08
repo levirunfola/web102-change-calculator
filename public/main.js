@@ -51,6 +51,3 @@ let moneyAmount = {
   return  console.log('calculated '+ due +' + '+ received);
 }
 button.addEventListener('click',click);
-
-
-
